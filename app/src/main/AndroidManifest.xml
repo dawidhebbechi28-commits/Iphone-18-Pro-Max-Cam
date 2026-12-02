@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
+<manifest xmlns:android="http://android.com"
+    xmlns:tools="http://android.com">
 
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission
@@ -17,7 +18,8 @@
         android:allowBackup="true"
         android:label="iPhone 18 Pro Max Cam"
         android:supportsRtl="true"
-        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+        tools:replace="android:theme">
 
         <activity
             android:name=".MainActivity"
